@@ -5,5 +5,5 @@ Coming soon…
 * two symlinks in /etc/munin/plugins with different name
 * each one with different env.ini_file in plugin-conf.d
 
-## Combine data from two Singles Info one graph
+## Combine data from two dongles into one graph
 * ...
