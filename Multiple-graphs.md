@@ -1,3 +1,8 @@
+Simple example for multiple (split) graphs from dual-sensor-devices:
+
+1. Temperature
+2. Humidity
+
 ## ~/.ism.ini
 The main configuration file will be used with `--live` to store all sensor data.
 
@@ -114,20 +119,7 @@ munin-run ism_indoor_hum config
 munin-run ism_indoor_hum
 ```
 
-### Troubleshooting
-Often systemd is a big source of trouble with default paths…
-
-```bash
-systemctl edit munin-node.service
-```
-
-```ini
-[Service]
-PrivateTmp=false
-ProtectHome=read-only
-```
-
-### Final step
+## Final step
 ```bash
 systemctl restart --no-block munin-node
 ```
