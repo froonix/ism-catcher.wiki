@@ -1,7 +1,14 @@
 Simple example for multiple (split) graphs from dual-sensor-devices:
 
-1. Temperature
-2. Humidity
+a. Temperature
+   - Room 1
+   - Room 2
+   - Room 3
+
+b. Humidity
+   - Room 1
+   - Room 2
+   - Room 3
 
 ## ~/.ism.ini
 The main configuration file will be used with `--live` to store all sensor data.
