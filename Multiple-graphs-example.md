@@ -97,7 +97,7 @@ user maxmustermann
 env.ini_file /full/path/to/.ism_indoor_hum.ini
 ```
 
-## Enable virtual plugins
+## Enable virtual plugin symlinks
 Now create the virtual plugin symlinks.
 
 ```bash
