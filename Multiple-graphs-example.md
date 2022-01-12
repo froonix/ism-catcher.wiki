@@ -97,7 +97,7 @@ user maxmustermann
 env.ini_file /full/path/to/.ism_indoor_hum.ini
 ```
 
-## Plugin symlinks
+## Enable virtual plugins
 Now create the virtual plugin symlinks.
 
 ```bash
@@ -105,9 +105,12 @@ ln -s /full/path/to/ism-catcher /etc/munin/plugins/ism_indoor_temp
 ln -s /full/path/to/ism-catcher /etc/munin/plugins/ism_indoor_hum
 ```
 
-## Test
+## Test and verify output
 ```bash
+munin-run ism_indoor_temp config
 munin-run ism_indoor_temp
+
+munin-run ism_indoor_hum config
 munin-run ism_indoor_hum
 ```
 
