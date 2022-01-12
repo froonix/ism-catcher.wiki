@@ -15,7 +15,6 @@ The main configuration file will be used with `--live` to store all sensor data.
 
 ```ini
 lowbatt = $USER
-;dbcleanup = 100
 
 [ROOM1_TEMP]
 model    = Oregon-THGR122N
