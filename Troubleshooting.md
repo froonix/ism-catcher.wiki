@@ -9,3 +9,7 @@ systemctl edit munin-node.service
 PrivateTmp=false
 ProtectHome=read-only
 ```
+
+```bash
+systemctl restart --no-block munin-node
+```
