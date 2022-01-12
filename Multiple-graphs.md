@@ -10,7 +10,8 @@ b. Humidity
    - Room 2
    - Room 3
 
-## ~/.ism.ini
+## ism-catcher
+### ~/.ism.ini
 The main configuration file will be used with `--live` to store all sensor data.
 
 ```ini
@@ -56,7 +57,7 @@ LOWBATT  = 0
 SOURCE   = humidity
 ```
 
-## ~/.ism_indoor_temp.ini
+### ~/.ism_indoor_temp.ini
 One INI file only for temperature graph.
 
 ```ini
@@ -74,7 +75,7 @@ LABEL    = Room 2
 LABEL    = Room 2
 ```
 
-## ~/.ism_indoor_hum.ini
+### ~/.ism_indoor_hum.ini
 One INI file only for humidity graph.
 
 ```ini
@@ -95,7 +96,8 @@ LABEL    = Room 2
 LABEL    = Room 2
 ```
 
-## /etc/munin/plugin-conf.d/ism
+## Munin-Node
+### /etc/munin/plugin-conf.d/ism
 Define a separate INI file for each virtual plugin.
 
 ```ini
@@ -108,7 +110,7 @@ user maxmustermann
 env.ini_file /full/path/to/.ism_indoor_hum.ini
 ```
 
-## Enable virtual plugin symlinks
+### Enable virtual plugin symlinks
 Now create the virtual plugin symlinks.
 
 ```bash
@@ -125,7 +127,7 @@ munin-run ism_indoor_hum config
 munin-run ism_indoor_hum
 ```
 
-## Final step
+### Final step
 ```bash
 systemctl restart --no-block munin-node
 ```
