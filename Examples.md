@@ -28,6 +28,9 @@ $ ism-catcher --watch=nexus_temperature,nexus_humidity,fridge
 03:35            -           -           2.8
 03:36            -           -           2.8
 03:37            -           -           2.8
+03:38            -           -           2.8
+03:39            -           -           2.8
+03:40            5.3        45.0         2.8
 ```
 
 ### Dump mode
