@@ -15,5 +15,5 @@ systemctl restart --no-block munin-node
 ```
 
 ## Alternative paths
-* Change `datadir` at your INI file to another directory to avoid changing `PrivateTmp=false`.
+* Change `datadir` at your INI file to another directory to avoid the `PrivateTmp=false` workaround.
 * Place `ism-catcher` and the INI file outside of user home directories to avoid changes to `ProtectHome`.
