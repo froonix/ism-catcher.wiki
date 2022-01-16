@@ -24,6 +24,8 @@ temperature.update no
 temperature.graph_title Temperature
 temperature.graph_category sensors
 temperature.graph_vlabel C
+temperature.graph_scale no
+temperature.line 0:BEBEBE
 temperature.graph_order \
         b1=Category;b1.example.net:ism.temp \
         b2=Category;b2.example.net:ism.temp \
@@ -39,6 +41,7 @@ humidity.graph_title Humidity
 humidity.graph_category sensors
 humidity.graph_args -l 0 -u 100
 humidity.graph_vlabel %
+humidity.graph_scale no
 humidity.graph_order \
         b1=Category;b1.example.net:ism.hum \
         b2=Category;b2.example.net:ism.hum \
