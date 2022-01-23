@@ -1,5 +1,11 @@
 ## Munin graphs
-[…]
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/day/liv.png)
+
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/day/test.png)
+
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/day/fri.png)
+
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/month/out.png)
 
 ## `ism-catcher` output
 ### Munin plugin mode
