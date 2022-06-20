@@ -5,6 +5,8 @@
 
 ![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/day/fri.png)
 
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/week/fri.png)
+
 ![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/ism/month/out.png)
 
 ## `ism-catcher` output
