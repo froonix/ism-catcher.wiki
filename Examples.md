@@ -69,7 +69,7 @@ $ ism-catcher --dump=acurite | tail -n 10
 ```
 
 ## Input from `rtl_433`
-### Current output format
+### Current JSON format
 ```json
 {"time" : "2022-07-31 04:04:38", "protocol" : 50, "model" : "Oregon-v1", "id" : 15, "channel" : 3, "battery_ok" : 1, "temperature_C" : 4.700, "mic" : "CHECKSUM", "mod" : "ASK", "freq" : 433.924, "rssi" : -12.281, "snr" : 29.863, "noise" : -42.144}
 {"time" : "2022-07-31 04:04:43", "protocol" : 50, "model" : "Oregon-v1", "id" : 15, "channel" : 3, "battery_ok" : 1, "temperature_C" : 4.700, "mic" : "CHECKSUM", "mod" : "ASK", "freq" : 433.923, "rssi" : -12.276, "snr" : 29.868, "noise" : -42.144}
@@ -101,7 +101,7 @@ $ ism-catcher --dump=acurite | tail -n 10
 {"time" : "2022-07-31 04:05:55", "protocol" : 50, "model" : "Oregon-v1", "id" : 14, "channel" : 1, "battery_ok" : 1, "temperature_C" : 18.400, "mic" : "CHECKSUM", "mod" : "ASK", "freq" : 433.920, "rssi" : -24.151, "snr" : 13.222, "noise" : -37.373}
 ```
 
-### Legacy output format
+### Legacy JSON format
 ```json
 {"time" : "2017-06-02 16:40:24", "model" : "OSv1 Temperature Sensor", "sid" : 10, "channel" : 3, "battery" : "OK", "temperature_C" : 7.200}
 {"time" : "2017-06-02 16:40:35", "model" : "OSv1 Temperature Sensor", "sid" : 6, "channel" : 2, "battery" : "OK", "temperature_C" : 30.100}
